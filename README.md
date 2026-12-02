@@ -9,7 +9,7 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Voir%20mon%20travail-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-two-rose-60.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Me%20contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TON-LIEN-LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Me%20contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lamyae-misbah-5ab274321/)
 [![Email](https://img.shields.io/badge/Email-misbahlamiae23%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:misbahlamiae23@gmail.com)
 
 </div>
