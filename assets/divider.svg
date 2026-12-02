@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 24" width="100%" fill="none">
+  <defs>
+    <linearGradient id="lineBase" x1="0" y1="12" x2="880" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0" />
+      <stop offset="25%" stop-color="#7c3aed" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.8" />
+      <stop offset="75%" stop-color="#0ea5e9" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .beam { animation: sweep 3.6s ease-in-out infinite; }
+      @keyframes sweep {
+        0% { transform: translateX(-160px); }
+        100% { transform: translateX(900px); }
+      }
+    </style>
+  </defs>
+  <rect x="0" y="11" width="880" height="2" rx="1" fill="url(#lineBase)" />
+  <rect class="beam" x="0" y="10.5" width="140" height="3" rx="1.5" fill="url(#pulse)" />
+</svg>

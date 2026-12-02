@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="100%" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="880" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b1a" />
+      <stop offset="50%" stop-color="#0d1330" />
+      <stop offset="100%" stop-color="#071528" />
+    </linearGradient>
+
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="880" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.7" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="45%" stop-color="#e0e7ff" />
+      <stop offset="75%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="lmGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="55%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+
+    <linearGradient id="wave1" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.35" />
+    </linearGradient>
+
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#818cf8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="clipCard">
+      <rect x="2" y="2" width="876" height="286" rx="22" />
+    </clipPath>
+
+    <style>
+      .orb1 { animation: float1 7s ease-in-out infinite; transform-origin: center; }
+      .orb2 { animation: float2 8.5s ease-in-out infinite; transform-origin: center; }
+      .star1 { animation: twinkle 3.2s ease-in-out infinite; }
+      .star2 { animation: twinkle 4.4s ease-in-out 1.1s infinite; }
+      .star3 { animation: twinkle 3.8s ease-in-out 2s infinite; }
+      .pulseDot { animation: pulse 2s ease-in-out infinite; transform-origin: 656px 47px; }
+      .waveMove { animation: slideWave 10s linear infinite; }
+      .waveMoveSlow { animation: slideWave 15s linear infinite reverse; }
+      @keyframes float1 {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(18px, -12px) scale(1.06); }
+      }
+      @keyframes float2 {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(-20px, 14px) scale(1.08); }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; transform: scale(0.85); }
+        50% { opacity: 1; transform: scale(1.15); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.45); }
+      }
+      @keyframes slideWave {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-220px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clipCard)">
+    <rect x="2" y="2" width="876" height="286" rx="22" fill="url(#bg)" />
+    <rect x="2" y="2" width="876" height="286" rx="22" fill="url(#grid)" />
+
+    <!-- Ambient Orbs -->
+    <circle class="orb1" cx="160" cy="80" r="170" fill="url(#orbViolet)" />
+    <circle class="orb2" cx="730" cy="210" r="190" fill="url(#orbCyan)" />
+
+    <!-- Twinkling AI Stars -->
+    <path class="star1" d="M775 56 L777.2 62.8 L784 65 L777.2 67.2 L775 74 L772.8 67.2 L766 65 L772.8 62.8 Z" fill="#e0f2fe" />
+    <path class="star2" d="M560 44 L561.5 48.5 L566 50 L561.5 51.5 L560 56 L558.5 51.5 L554 50 L558.5 48.5 Z" fill="#c4b5fd" />
+    <circle class="star3" cx="818" cy="112" r="2.2" fill="#38bdf8" />
+    <circle class="star1" cx="695" cy="138" r="1.8" fill="#a78bfa" />
+
+    <!-- Flowing Bottom Waves -->
+    <g class="waveMove" opacity="0.85">
+      <path d="M0 245 Q 110 215, 220 245 T 440 245 T 660 245 T 880 245 T 1100 245 L 1100 295 L 0 295 Z" fill="url(#wave1)" />
+    </g>
+    <g class="waveMoveSlow" opacity="0.55">
+      <path d="M0 258 Q 110 232, 220 258 T 440 258 T 660 258 T 880 258 T 1100 258 L 1100 295 L 0 295 Z" fill="url(#wave1)" />
+    </g>
+
+    <!-- Top Bar: LM Monogram + School Pill -->
+    <rect x="44" y="30" width="40" height="40" rx="11" fill="url(#lmGrad)" />
+    <path d="M55 42V58H62" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M66 58V42L71.5 50.5L77 42V58" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <rect x="98" y="34" width="208" height="30" rx="15" fill="#1e1b4b" fill-opacity="0.7" stroke="#818cf8" stroke-opacity="0.35" />
+    <text x="114" y="53.5" fill="#c7d2fe" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">
+      ENSA El Jadida · Promo 2027
+    </text>
+
+    <!-- Top Right: Pulsing Status Pill -->
+    <rect x="636" y="32" width="202" height="30" rx="15" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.45" />
+    <circle class="pulseDot" cx="656" cy="47" r="4.5" fill="#34d399" />
+    <text x="669" y="51.5" fill="#a7f3d0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600">
+      Disponible · Stage PFE
+    </text>
+
+    <!-- Main Hero Title & Subtitle -->
+    <text x="44" y="136" fill="url(#nameGrad)" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">
+      Lamyae Misbah
+    </text>
+
+    <text x="46" y="172" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17.5" font-weight="600">
+      Data Engineering  ·  AI &amp; NLP  ·  Full-Stack Development
+    </text>
+
+    <text x="46" y="206" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="400">
+      Pipelines Big Data temps réel (Kafka, Spark, Cassandra) · Systèmes Multi-LLM &amp; RAG · Apps Web/Mobile
+    </text>
+  </g>
+
+  <!-- Outer Neon Border -->
+  <rect x="2" y="2" width="876" height="286" rx="22" stroke="url(#borderGlow)" stroke-width="1.5" />
+</svg>
